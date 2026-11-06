@@ -1,7 +1,6 @@
 ---
 title: "Schools"
 description: "How Spokane County high school sports programs can request funding from Play 4 More."
-kicker: "For schools"
 lede: "If your program has a need, we want to hear it. A short email is enough to start."
 window_title: "SCHOOLS.DIR"
 body_title: "APPLY.TXT"
@@ -58,13 +57,13 @@ You don't need a formal application. Send an email with:
 6. Any deadline or date the funds are needed by
 7. Whether the school or another group is covering part of the cost
 
-Email <a href="mailto:grants@play4more.org?subject=Grant%20request%3A%20school%20and%20program">grants@play4more.org</a> with the subject "Grant request: [School] [Program]."
+Email <a href="mailto:grants@play4more.org?subject=Grant%20request%3A%20school%20and%20program">grants@play4more.org</a> with your school and program in the subject line.
 
 ## Apply
 
 <div class="callout callout--dark">
   <h3>The ask is one email.</h3>
-  <p>Tell us who you serve, what you need, and what it unlocks. We'll take it from there.</p>
+  <p>Tell us who you serve, what you need, and what it unlocks.</p>
   <p><a class="btn btn--primary" href="mailto:grants@play4more.org?subject=Grant%20request%20for%20Play%204%20More">Start a grant request</a></p>
 </div>
 

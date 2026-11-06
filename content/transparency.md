@@ -1,7 +1,6 @@
 ---
 title: "Transparency"
 description: "Play 4 More's legal status, EIN, governing documents, financial information, and donor policies."
-kicker: "The receipts"
 lede: "A small nonprofit should be easy to check up on. Here's where to start."
 window_title: "TRANSPARENCY.TXT"
 body_title: "RECEIPTS.TXT"
@@ -59,7 +58,7 @@ We publish a summary of grants and operating costs each year. If you want the de
 
 ## Governance
 
-Play 4 More is governed by a volunteer board of directors made up of Spokane County residents. The board reviews grant requests, approves the annual budget, and keeps the organization's records.
+Play 4 More is governed by a volunteer board of directors made up of Spokane County residents. The board reviews grants and approves the budget.
 
 Board members are not paid for their service. Board terms and the current roster are available on request while the founding board is being seated. Email <a href="mailto:board@play4more.org">board@play4more.org</a>.
 
@@ -67,8 +66,8 @@ Board members are not paid for their service. Board terms and the current roster
 
 - Gifts are used for the charitable purpose described on this site.
 - Restricted gifts are honored whenever possible. If a restriction can't be met, we'll contact the donor before using the funds differently.
-- Every gift receives a receipt. Email <a href="mailto:give@play4more.org">give@play4more.org</a> if you need a replacement.
-- Donors may give anonymously. We still collect the information needed for tax records.
+- Every gift receives a receipt. Email <a href="mailto:give@play4more.org">give@play4more.org</a> if yours is missing.
+- Donors may give anonymously. We still collect tax information.
 - We do not sell or trade donor information.
 
 ## Questions

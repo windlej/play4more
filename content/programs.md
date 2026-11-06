@@ -1,7 +1,6 @@
 ---
 title: "Programs"
 description: "What Play 4 More funds for Spokane County high school sports: fees, gear, travel, tournament entries, and facility time."
-kicker: "What we fund"
 lede: "We cover the unglamorous costs that keep a season moving — the ones that quietly decide who gets to play."
 window_title: "PROGRAMS.DOC"
 body_title: "GRANT_GUIDE.TXT"
@@ -45,7 +44,7 @@ Buses, fuel, meals, and entry fees for road games and postseason runs. Travel is
 
 ### Facility time
 
-Gym rentals, field time, and the odd expense that keeps practice on the schedule. Practice is where a season is built, and it shouldn't depend on a lucky donation.
+Gym rentals, field time, and the odd expense that keeps practice on the schedule. Practice is where a season is built, and it shouldn't depend on luck.
 
 ## What we don't cover
 

@@ -78,6 +78,8 @@ Warm, direct, local. Short sentences. Concrete costs and real places. Sports lan
 - Keep one strong color field at a time: teal for programs, orange for the guestbook, cream for benefits.
 - Use natural photographs when available. The current court illustrations are placeholders, not a permanent style.
 - Motion: one slow, two-step arrow in the ticker. Respect `prefers-reduced-motion`; no fake loading screens or system alerts.
+- **No separate eyebrow labels above headings.** The window title bar is the label; the heading carries the message. This is an intentional waiver of Impeccable's kicker rule because the window chrome is structural, not a decorative kicker.
+- **Nested windows and inset wells are intentional.** A facts screen inside a window, a beveled note inside a card, and a guestbook card inside a window are part of the retro desktop world, not accidental nested cards.
 
 ## Social card
 
@@ -90,5 +92,6 @@ The shipped site is designed to pass Lighthouse accessibility checks at 100. Kee
 - Preserve the skip link, heading order, and landmark structure.
 - Keep focus visible; never remove outlines without a replacement.
 - Test at 1440, 1050, 760, and 390px.
-- Keep labels at least 10px mono uppercase, and body copy at 16px.
+- Keep functional labels at **11px minimum**; buttons and primary navigation can use 12px. Body copy stays at 16px, supporting copy at 14–15px. Legal smallprint can use 10px.
 - Maintain 4.5:1 contrast for small text.
+- The orange **4** in the wordmark sits on a cream chip so it keeps 3:1 contrast on the grey header. Keep that treatment if you change the header surface.

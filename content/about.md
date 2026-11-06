@@ -1,7 +1,6 @@
 ---
 title: "About"
 description: "Play 4 More is a volunteer-run 501(c)(3) public charity in Medical Lake, Washington, funding high school sports across Spokane County."
-kicker: "The organization"
 lede: "A small, local nonprofit with one job: keep Spokane County kids in the game."
 window_title: "ABOUT.TXT"
 body_title: "MISSION.TXT"
@@ -36,7 +35,7 @@ We believe a team is one of the best things a school can offer. It teaches kids 
 
 - **The team is the point.** Every dollar should make it easier for a student to be part of one.
 - **Local money, local decisions.** The people closest to Spokane County schools should decide where the money goes.
-- **Keep it simple.** A short request, a clear decision, and a check to the school program.
+- **Keep it simple.** A short request, a clear decision, and a direct grant.
 - **Show the receipts.** A small nonprofit should be easy to check up on.
 
 ## How grants work
@@ -60,7 +59,7 @@ Schools send a short request. A volunteer board reviews it before each season. A
 
 ## Board & leadership
 
-Play 4 More is governed by a volunteer board of Spokane County residents. Board members are not paid, and grant decisions are made by the board as a group.
+Play 4 More is governed by a volunteer board of Spokane County residents. Board members are not paid, and the board makes grant decisions together.
 
 The founding board roster, terms, and bios are being finalized for publication. For the current roster or to reach the board directly, email <a href="mailto:board@play4more.org">board@play4more.org</a>.
 

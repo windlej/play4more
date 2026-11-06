@@ -11,3 +11,7 @@ node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Impeccable's platform-specific engine binary is downloaded on first use
+.opencode/skills/impeccable/scripts/bin/
+.impeccable/config.local.json

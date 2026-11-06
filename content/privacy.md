@@ -1,7 +1,6 @@
 ---
 title: "Privacy"
 description: "How Play 4 More handles information from visitors, donors, and schools."
-kicker: "Privacy"
 lede: "Short version: we don't track you, and we don't sell your information."
 window_title: "PRIVACY.TXT"
 body_title: "POLICY.TXT"
@@ -36,14 +35,14 @@ This policy describes how Play 4 More handles information when you visit play4mo
 
 We only collect what you choose to send us:
 
-- Your name, email address, and the contents of your message when you email us.
+- Your name, email address, and the contents of your email.
 - Information you include in a grant request, such as your school, role, and program details.
 - Donation information you provide when arranging a gift. Online payment processing, when it launches, will be handled by a payment provider; we won't store card numbers on this site.
 - Standard technical information processed by our hosting provider when a page is requested, such as an IP address and browser type, for security and reliability.
 
 ## Cookies and analytics
 
-We do not set cookies for analytics or advertising, and we don't run third-party analytics or build a profile of you. Our hosting provider may set a security cookie or process standard request logs to keep the site online and protect it from abuse.
+We do not set cookies for analytics or advertising, and we don't run third-party analytics or build a profile of you. Our hosting provider may set a security cookie or process standard request logs to keep the site online and secure.
 
 ## How we use information
 

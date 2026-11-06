@@ -1,7 +1,6 @@
 ---
 title: "Contact"
 description: "Contact Play 4 More in Medical Lake, Washington, about grants, giving, volunteering, or Owen's story."
-kicker: "Say hello"
 lede: "Questions about a grant, a gift, or the fund? A real person will get back to you."
 window_title: "CONTACT.TXT"
 body_title: "ADDRESS_BOOK.TXT"

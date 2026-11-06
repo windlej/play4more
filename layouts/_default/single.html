@@ -10,7 +10,6 @@
         <span class="win__squares" aria-hidden="true"><i></i><i></i><i></i></span>
       </div>
       <div class="win__body">
-        {{ with .Params.kicker }}<p class="kicker">{{ . }}</p>{{ end }}
         <h1 class="display display--page">{{ .Title }}</h1>
         {{ with .Params.lede }}<p class="lede">{{ . | markdownify }}</p>{{ end }}
       </div>

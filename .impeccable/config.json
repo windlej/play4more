@@ -1,0 +1,11 @@
+{
+  "detector": {
+    "ignoreRules": [
+      "hard-offset-shadow",
+      "codex-grid-background",
+      "repeating-stripes-gradient",
+      "kicker-above-heading",
+      "nested-cards"
+    ]
+  }
+}

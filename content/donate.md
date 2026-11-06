@@ -1,7 +1,6 @@
 ---
 title: "Donate"
 description: "Give to Play 4 More and put local dollars on the court for Spokane County high school sports."
-kicker: "Give"
 lede: "Put your dollars on the court. Gifts support local grants for Spokane County high school sports."
 window_title: "DONATE.EXE"
 body_title: "WAYS_TO_GIVE.TXT"

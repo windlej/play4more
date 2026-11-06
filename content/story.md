@@ -1,7 +1,6 @@
 ---
 title: "Owen's story"
 description: "Play 4 More is inspired by Owen Pitts of Medical Lake, Washington, and his love for basketball."
-kicker: "Why we play"
 lede: "Play 4 More starts with Owen Pitts, a Medical Lake kid, and a love for basketball that's bigger than one season."
 window_title: "OUR_STORY.TXT"
 body_title: "OWEN_PITTS.TXT"

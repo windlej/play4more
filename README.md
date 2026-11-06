@@ -14,7 +14,8 @@ The design is a retro desktop: offset windows, hard bevels, file names, and brig
 - Self-hosted fonts and a custom logo, favicon, Apple touch icon, and 1200 × 630 social card
 - Cloudflare Pages headers and redirects
 - A GitHub Actions workflow for deploying to Cloudflare Pages (optional)
-- Brand notes in [`BRAND.md`](BRAND.md)
+- Brand notes in [`BRAND.md`](BRAND.md) and product context in [`PRODUCT.md`](PRODUCT.md)
+- The [Impeccable](https://impeccable.style) design skill installed project-locally for future design work
 
 ## Quick start
 
@@ -168,6 +169,25 @@ After Google for Nonprofits approves the organization:
 
 Google's approval process and eligibility can change. Follow the current instructions in the Google for Nonprofits application.
 
+## Design workflow
+
+Impeccable is installed in this repository at `.opencode/skills/impeccable/`. It is an agent skill for critique, audits, typography, layout, and polish. `PRODUCT.md` captures the audience and product truth; `BRAND.md` is the human-facing visual system.
+
+The platform-specific Impeccable engine binary is intentionally ignored. The launcher downloads it on first use, or you can reinstall the skill:
+
+```sh
+npx impeccable install --providers=opencode --scope=project
+```
+
+Run the mechanical design detector against the built site:
+
+```sh
+hugo --cleanDestinationDir --minify --gc
+.opencode/skills/impeccable/scripts/impeccable detect --json public
+```
+
+The detector immediately flags some things this project does on purpose. `.impeccable/config.json` waives the rules for hard offset shadows, the tiled desktop background, the patterned orange field, window title bars (which are structural labels, not eyebrow chips), and nested window/inset patterns. The design reasoning is in `BRAND.md`. Do not waive new findings without deciding they are part of the incumbent world.
+
 ## Editing content
 
 | What | Where |
@@ -213,7 +233,10 @@ The retro window furniture is decorative. The small squares in the title bars ar
 ├── brand/email-signature.html # paste-ready Gmail signature
 ├── docs/preview.png           # README screenshot
 ├── .github/workflows/deploy.yml
+├── .impeccable/config.json    # intentional detector waivers
+├── .opencode/                 # project-local Impeccable skill
 ├── BRAND.md
+├── PRODUCT.md
 ├── hugo.toml
 └── README.md
 ```
@@ -222,6 +245,7 @@ The retro window furniture is decorative. The small squares in the title bars ar
 
 - [Hugo](https://gohugo.io/) static site generator
 - [Host Grotesk](https://fonts.google.com/specimen/Host+Grotesk), [IBM Plex Sans](https://fonts.google.com/specimen/IBM+Plex+Sans), and [IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono), self-hosted under the SIL Open Font License
+- [Impeccable](https://impeccable.style) design skill for critique and quality checks
 - Cloudflare Pages for hosting
 - Hand-written HTML and CSS; no JavaScript, analytics, or cookies
 
