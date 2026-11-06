@@ -1,0 +1,14 @@
+{{- $give := site.Params.giveEmail -}}
+{{- with site.Params.donateURL -}}
+<div class="callout callout--dark">
+  <h2 class="callout-heading">Give online</h2>
+  <p>Use our secure giving page to make a one-time or monthly gift. You'll get a receipt by email.</p>
+  <p><a class="btn btn--primary" href="{{ . }}" rel="noopener">Give securely</a></p>
+</div>
+{{- else -}}
+<div class="callout callout--dark">
+  <h2 class="callout-heading">Online giving is being set up.</h2>
+  <p>To give today, email <a href="mailto:{{ $give }}?subject=Gift%20to%20Play%204%20More">{{ $give }}</a> and we'll send a secure way to give. One-time and monthly gifts are welcome.</p>
+  <p><a class="btn btn--primary" href="mailto:{{ $give }}?subject=Gift%20to%20Play%204%20More">Email the giving team</a></p>
+</div>
+{{- end -}}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="p4m-fav-title">
+  <title id="p4m-fav-title">Play 4 More</title>
+  <rect width="64" height="64" fill="#F6F7EB"/>
+  <rect width="64" height="13" fill="#393E41"/>
+  <rect x="5" y="4.5" width="4" height="4" fill="#44BBA4"/>
+  <rect x="11" y="4.5" width="4" height="4" fill="#E94F37"/>
+  <rect x="17" y="4.5" width="4" height="4" fill="#3F88C5"/>
+  <circle cx="32" cy="39" r="18" fill="#E94F37" stroke="#1C2022" stroke-width="2.5"/>
+  <path d="M14 39h36M32 21v36" fill="none" stroke="#1C2022" stroke-width="2.5"/>
+  <path d="M21.2 24.3c5.6 4.4 5.6 25 0 29.4M42.8 24.3c-5.6 4.4-5.6 25 0 29.4" fill="none" stroke="#1C2022" stroke-width="2"/>
+  <path d="M15 51.5h34" stroke="#1C2022" stroke-width="2"/>
+</svg>

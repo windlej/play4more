@@ -1,0 +1,68 @@
+<footer class="site-footer">
+  <div class="site-footer__bar">
+    <div class="desktop">
+      <span>PLAY4MORE.ORG</span>
+      <span>SPOKANE COUNTY, WASHINGTON</span>
+      <span>EST. {{ site.Params.founded }}</span>
+    </div>
+  </div>
+
+  <div class="desktop site-footer__main">
+    <div class="grid footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="{{ "/" | relURL }}">
+          <img class="brand__mark" src="{{ "img/logo-mark.svg" | relURL }}" alt="" width="42" height="42">
+          <span class="brand__text">
+            <span class="brand__name">PLAY <span class="brand__four">4</span> MORE</span>
+            <span class="brand__sub">More kids. More seasons.</span>
+            <span class="sr-only"> — home</span>
+          </span>
+        </a>
+        <p class="footer__mission">Local money for local high school sports. We fund the fees, gear, and travel that keep Spokane County kids in the game.</p>
+        <a class="footer__email" href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>
+      </div>
+
+      <nav class="footer__groups" aria-label="Footer">
+        <div class="footer__group">
+          <h2>Play</h2>
+          <ul class="footer__links">
+            {{- range site.Menus.footer_play }}
+            <li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>
+            {{- end }}
+          </ul>
+        </div>
+        <div class="footer__group">
+          <h2>Learn</h2>
+          <ul class="footer__links">
+            {{- range site.Menus.footer_learn }}
+            <li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>
+            {{- end }}
+          </ul>
+        </div>
+        <div class="footer__group">
+          <h2>Give</h2>
+          <ul class="footer__links">
+            {{- range site.Menus.footer_give }}
+            <li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>
+            {{- end }}
+          </ul>
+        </div>
+        <div class="footer__group">
+          <h2>Connect</h2>
+          <ul class="footer__links">
+            {{- range site.Menus.footer_connect }}
+            <li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>
+            {{- end }}
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+  <div class="site-footer__legal">
+    <div class="desktop">
+      <p>© {{ now.Format "2006" }} {{ site.Title }}. A 501(c)(3) public charity. EIN {{ site.Params.ein }}. Donations are tax-deductible to the extent allowed by law.</p>
+      <p>{{ site.Params.address }} · <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a> · <a href="{{ "/privacy/" | relURL }}">Privacy</a></p>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,74 @@
+{{ define "main" }}
+{{- $fallbackTitle := "README.TXT" -}}
+{{- with .File }}{{ $fallbackTitle = printf "%s.TXT" (upper .BaseFileName) }}{{ end -}}
+{{- $windowTitle := .Params.window_title | default $fallbackTitle -}}
+<div class="page">
+  <div class="desktop grid page__head">
+    <div class="win page__header">
+      <div class="win__bar">
+        <span class="win__title">{{ $windowTitle }}</span>
+        <span class="win__squares" aria-hidden="true"><i></i><i></i><i></i></span>
+      </div>
+      <div class="win__body">
+        {{ with .Params.kicker }}<p class="kicker">{{ . }}</p>{{ end }}
+        <h1 class="display display--page">{{ .Title }}</h1>
+        {{ with .Params.lede }}<p class="lede">{{ . | markdownify }}</p>{{ end }}
+      </div>
+    </div>
+
+    <aside class="win page__facts">
+      <div class="win__bar win__bar--teal">
+        <span class="win__title">AT_A_GLANCE.TXT</span>
+        <span class="win__squares" aria-hidden="true"><i></i><i></i><i></i></span>
+      </div>
+      <div class="win__body facts-wrap">
+        <div class="facts-screen">
+          <div class="facts-screen__head">
+            <span>{{ .Section | default "P4M" | upper }} / QUICK_READ</span>
+            <span class="facts-screen__cursor" aria-hidden="true">▌</span>
+          </div>
+          <dl class="facts">
+            {{- range .Params.facts }}
+            <div class="facts__row"><dt>{{ .label }}</dt><dd>{{ .value }}</dd></div>
+            {{- else }}
+            <div class="facts__row"><dt>Org</dt><dd>Play 4 More</dd></div>
+            <div class="facts__row"><dt>Status</dt><dd>501(c)(3) public charity</dd></div>
+            <div class="facts__row"><dt>Based</dt><dd>Medical Lake, WA</dd></div>
+            <div class="facts__row"><dt>Serving</dt><dd>Spokane County</dd></div>
+            {{- end }}
+          </dl>
+        </div>
+        <p class="facts__note">{{ .Params.facts_note | default "Questions? Email hello@play4more.org." }}</p>
+      </div>
+    </aside>
+  </div>
+
+  <div class="desktop grid page__body">
+    <article class="win page__content">
+      <div class="win__bar">
+        <span class="win__title">{{ .Params.body_title | default "README.TXT" }}</span>
+        <span class="win__squares" aria-hidden="true"><i></i><i></i><i></i></span>
+      </div>
+      <div class="win__body prose">
+        {{ .Content }}
+      </div>
+    </article>
+
+    <aside class="page__side">
+      {{- with .Params.sidebar_title }}
+      <div class="win">
+        <div class="win__bar win__bar--blue">
+          <span class="win__title">{{ . }}</span>
+          <span class="win__squares" aria-hidden="true"><i></i><i></i><i></i></span>
+        </div>
+        <div class="win__body side-panel__body prose prose--small">
+          {{ $.Params.sidebar | markdownify }}
+        </div>
+      </div>
+      {{- end }}
+
+      {{ partial "contact-card.html" . }}
+    </aside>
+  </div>
+</div>
+{{ end }}

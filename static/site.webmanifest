@@ -1,0 +1,22 @@
+{
+  "name": "Play 4 More",
+  "short_name": "Play 4 More",
+  "description": "Local money for local high school sports in Spokane County, Washington.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#393e41",
+  "theme_color": "#393e41",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "type": "image/png",
+      "sizes": "180x180"
+    }
+  ]
+}

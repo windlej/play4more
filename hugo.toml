@@ -1,0 +1,104 @@
+baseURL = "https://play4more.org/"
+languageCode = "en-US"
+title = "Play 4 More"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  description = "Play 4 More is a Spokane County nonprofit funding the fees, gear, and travel that keep local high school athletes in the game. Inspired by Owen Pitts of Medical Lake."
+  email = "hello@play4more.org"
+  giveEmail = "give@play4more.org"
+  grantsEmail = "grants@play4more.org"
+  boardEmail = "board@play4more.org"
+  address = "PO Box 0000, Medical Lake, WA 99022"
+  ein = "XX-XXXXXXX"
+  founded = "2026"
+  donateURL = ""
+  googleSiteVerification = ""
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.extensions]
+      linkify = false
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[[menus.main]]
+name = "Our story"
+pageRef = "/story"
+weight = 10
+
+[[menus.main]]
+name = "Programs"
+pageRef = "/programs"
+weight = 20
+
+[[menus.main]]
+name = "Schools"
+pageRef = "/schools"
+weight = 30
+
+[[menus.main]]
+name = "About"
+pageRef = "/about"
+weight = 40
+
+[[menus.main]]
+name = "Contact"
+pageRef = "/contact"
+weight = 50
+
+[[menus.footer_play]]
+name = "Home"
+url = "/"
+weight = 10
+
+[[menus.footer_play]]
+name = "Our story"
+pageRef = "/story"
+weight = 20
+
+[[menus.footer_play]]
+name = "Programs"
+pageRef = "/programs"
+weight = 30
+
+[[menus.footer_learn]]
+name = "Schools"
+pageRef = "/schools"
+weight = 10
+
+[[menus.footer_learn]]
+name = "About"
+pageRef = "/about"
+weight = 20
+
+[[menus.footer_learn]]
+name = "Transparency"
+pageRef = "/transparency"
+weight = 30
+
+[[menus.footer_give]]
+name = "Donate"
+pageRef = "/donate"
+weight = 10
+
+[[menus.footer_give]]
+name = "Sponsor a team"
+url = "/donate/#sponsor-a-team"
+weight = 20
+
+[[menus.footer_give]]
+name = "Volunteer"
+url = "/contact/#volunteer"
+weight = 30
+
+[[menus.footer_connect]]
+name = "Contact"
+pageRef = "/contact"
+weight = 10
+
+[[menus.footer_connect]]
+name = "Privacy"
+pageRef = "/privacy"
+weight = 20
