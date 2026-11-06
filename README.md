@@ -2,6 +2,8 @@
 
 A simple, hand-built Hugo site for **Play 4 More**, a Spokane County nonprofit raising money for local high school sports. Inspired by Owen Pitts of Medical Lake, Washington.
 
+![Play 4 More home page](docs/preview.png)
+
 The design is a retro desktop: offset windows, hard bevels, file names, and bright color fields. No JavaScript, no analytics, no framework. It builds to plain HTML, CSS, and a few self-hosted fonts.
 
 ## What's here
@@ -209,6 +211,7 @@ The retro window furniture is decorative. The small squares in the title bars ar
 │   ├── apple-touch-icon.png
 │   └── site.webmanifest
 ├── brand/email-signature.html # paste-ready Gmail signature
+├── docs/preview.png           # README screenshot
 ├── .github/workflows/deploy.yml
 ├── BRAND.md
 ├── hugo.toml
