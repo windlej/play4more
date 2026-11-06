@@ -1,14 +1,14 @@
 ---
 title: "Schools"
-description: "How Spokane County high school sports programs can request funding from Play 4 More."
-lede: "If your program has a need, we want to hear it. A short email is enough to start."
+description: "How Medical Lake High School athletic programs can request funding from Play 4 More."
+lede: "If your Medical Lake High School program has a need, we want to hear it. A short email is enough to start."
 window_title: "SCHOOLS.DIR"
 body_title: "APPLY.TXT"
 facts:
   - label: "Eligible"
-    value: "Public HS programs"
+    value: "Medical Lake HS"
   - label: "Area"
-    value: "Spokane County"
+    value: "Medical Lake"
   - label: "Ask"
     value: "A short email"
   - label: "Review"
@@ -30,9 +30,9 @@ sidebar: |
 
 ## Who can apply
 
-Public high school athletic programs in Spokane County, Washington. That includes teams and programs based at a public high school and supported by the school.
+Medical Lake High School athletic programs. That includes teams and programs based at the high school and supported by the school.
 
-Our focus is on requests that remove a direct cost for students. If a program serves a mix of schools or a regional team, email us and we'll figure out whether it fits.
+Our focus is on requests that remove a direct cost for students. If your team is based at Medical Lake High School but includes students from neighboring schools, tell us how it works and we'll take a look.
 
 ## What we fund
 
@@ -83,7 +83,7 @@ Email <a href="mailto:grants@play4more.org?subject=Grant%20request%3A%20school%2
 
 <details class="disclosure">
 <summary>Do you fund club or travel teams?</summary>
-<p>Our focus is school-affiliated programs. If your team is connected to a public high school, tell us how and we'll take a look.</p>
+<p>Our focus is Medical Lake High School programs. If your team is connected to the high school, tell us how and we'll take a look.</p>
 </details>
 
 <details class="disclosure">
@@ -98,11 +98,11 @@ Email <a href="mailto:grants@play4more.org?subject=Grant%20request%3A%20school%2
 
 <details class="disclosure">
 <summary>What if we don't have a 501(c)(3)?</summary>
-<p>You don't need one. Public school programs apply through their school. We'll confirm the right contact and payment details with you.</p>
+<p>You don't need one. Medical Lake High School programs apply through the school. We'll confirm the right contact and payment details with you.</p>
 </details>
 
-## Communities we serve
+## Current focus
 
-We focus on Spokane County, including Medical Lake, Cheney, Airway Heights, Spokane, and the surrounding communities. Partner schools and funded programs will be listed here as grants are awarded.
+Right now, Play 4 More is focused on Medical Lake High School. If the fund expands to other schools, we'll update this page.
 
 <p class="micro">Questions about eligibility? Email <a href="mailto:grants@play4more.org">grants@play4more.org</a>.</p>

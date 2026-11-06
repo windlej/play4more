@@ -5,7 +5,7 @@ enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
 
 [params]
-  description = "Play 4 More is a Spokane County nonprofit funding the fees, gear, and travel that keep local high school athletes in the game. Inspired by Owen Pitts of Medical Lake."
+  description = "Play 4 More is a Medical Lake nonprofit funding the fees, gear, and travel that keep Medical Lake High School athletes in the game. Inspired by Owen Pitts of Medical Lake."
   email = "hello@play4more.org"
   giveEmail = "give@play4more.org"
   grantsEmail = "grants@play4more.org"

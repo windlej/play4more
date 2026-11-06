@@ -28,12 +28,12 @@ sidebar: |
 
 ## Legal status
 
-Play 4 More is a 501(c)(3) public charity based in Medical Lake, Washington, serving Spokane County. Gifts are tax-deductible to the extent allowed by law.
+Play 4 More is a 501(c)(3) public charity based in Medical Lake, Washington, supporting Medical Lake High School athletics. Gifts are tax-deductible to the extent allowed by law.
 
 - **Legal name:** Play 4 More
 - **EIN:** XX-XXXXXXX
 - **Principal office:** Medical Lake, Washington
-- **Service area:** Spokane County, Washington
+- **Current focus:** Medical Lake High School
 - **Founded:** 2026
 
 ## Documents
@@ -52,13 +52,13 @@ We'll add public download links here as the document library is finalized.
 
 ## Where the money goes
 
-Grants to Spokane County high school sports programs are the main expense. The fund also carries modest operating costs: filing fees, insurance, bank fees, and a PO box. Play 4 More is volunteer-run and does not use paid fundraisers.
+Grants to Medical Lake High School athletic programs are the main expense. The fund also carries modest operating costs: filing fees, insurance, bank fees, and a PO box. Play 4 More is volunteer-run and does not use paid fundraisers.
 
 We publish a summary of grants and operating costs each year. If you want the details before then, ask.
 
 ## Governance
 
-Play 4 More is governed by a volunteer board of directors made up of Spokane County residents. The board reviews grants and approves the budget.
+Play 4 More is governed by a volunteer board of directors made up of Medical Lake residents. The board reviews grants and approves the budget.
 
 Board members are not paid for their service. Board terms and the current roster are available on request while the founding board is being seated. Email <a href="mailto:board@play4more.org">board@play4more.org</a>.
 

@@ -1,6 +1,6 @@
 # Play 4 More
 
-A simple, hand-built Hugo site for **Play 4 More**, a Spokane County nonprofit raising money for local high school sports. Inspired by Owen Pitts of Medical Lake, Washington.
+A simple, hand-built Hugo site for **Play 4 More**, a Medical Lake nonprofit raising money for Medical Lake High School sports. Inspired by Owen Pitts of Medical Lake, Washington.
 
 ![Play 4 More home page](docs/preview.png)
 

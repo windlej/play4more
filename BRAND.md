@@ -1,6 +1,6 @@
 # Play 4 More — brand notes
 
-A working brand kit for **Play 4 More**, a Spokane County nonprofit inspired by Owen Pitts of Medical Lake.
+A working brand kit for **Play 4 More**, a Medical Lake nonprofit inspired by Owen Pitts of Medical Lake.
 
 ## The idea
 
@@ -8,7 +8,7 @@ Play 4 More is a small, local fund for a very human game. The brand borrows the 
 
 **Tagline:** More kids. More seasons. More game.
 
-**Short version:** Local money for local high school sports.
+**Short version:** Local money for Medical Lake High School sports.
 
 **Inspired by:** Owen Pitts · Medical Lake, WA
 
@@ -63,7 +63,7 @@ Display sizes: hero `clamp(3.3rem, 7.2vw, 5.5rem)`, section `clamp(2.15rem, 4.6v
 
 Warm, direct, local. Short sentences. Concrete costs and real places. Sports language without sports clichés.
 
-- Say **"kids," "teams," "school programs," "Spokane County."**
+- Say **"kids," "teams," "Medical Lake High School," "Medical Lake."**
 - Prefer **"the fee, the ride, the uniform"** over "holistic athletic empowerment."
 - Be honest about what the fund can and cannot do.
 - Do not invent Owen's biography, quotes, statistics, testimonials, grant amounts, or financial percentages. Add those only when the family and board confirm them.

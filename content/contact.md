@@ -56,9 +56,9 @@ Play 4 More is volunteer-run, and there is room for more help. We need people wh
 
 Email <a href="mailto:hello@play4more.org?subject=Volunteering%20with%20Play%204%20More">hello@play4more.org</a> with a sentence about what you'd like to do. No experience required — just a connection to local sports.
 
-## For schools
+## For Medical Lake High School
 
-If you're a coach or athletic director, start with the [grant guide](/schools/#apply). A short email with the school, program, need, and amount is enough to begin.
+If you're a coach or athletic director at Medical Lake High School, start with the [grant guide](/schools/#apply). A short email with the program, need, and amount is enough to begin.
 
 ## For media
 

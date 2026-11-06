@@ -15,7 +15,7 @@ facts:
     value: "Play 4 More"
 sidebar_title: "KEEP_READING.TXT"
 sidebar: |
-  **The short version:** Owen's love for the game is the reason this fund exists. The money it raises goes to local high school sports.
+  **The short version:** Owen's love for the game is the reason this fund exists. The money it raises goes to Medical Lake High School sports.
 
   - [What we fund](/programs/)
   - [How schools apply](/schools/)

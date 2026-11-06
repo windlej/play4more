@@ -8,21 +8,21 @@ web
 
 ## Users
 
-**Primary:** donors and community members in Spokane County, Washington — local residents, alumni, families, and small businesses who care about kids having a fair shot at high school sports. They arrive curious, often from a shared link or a local recommendation, and need to understand quickly whether the fund is real, local, and trustworthy.
+**Primary:** donors and community members in Medical Lake, Washington — local residents, alumni, families, and small businesses who care about kids having a fair shot at high school sports. They arrive curious, often from a shared link or a local recommendation, and need to understand quickly whether the fund is real, local, and trustworthy.
 
-**Secondary:** coaches and athletic directors at public high schools in Spokane County who need a clear, low-friction way to ask for funding.
+**Secondary:** coaches and athletic directors at Medical Lake High School who need a clear, low-friction way to ask for funding.
 
 **Also present:** Owen Pitts's family, friends, and the Medical Lake community, who need the story handled with care and accuracy.
 
 ## Product Purpose
 
-Play 4 More raises money for local high school sports in Spokane County and puts it back into school programs. The site exists to tell Owen Pitts's story, explain what the fund pays for, show that the organization is legitimate and local, and make giving feel like a natural next step rather than a pressure tactic.
+Play 4 More raises money for Medical Lake High School sports and puts it back into school programs. The site exists to tell Owen Pitts's story, explain what the fund pays for, show that the organization is legitimate and local, and make giving feel like a natural next step rather than a pressure tactic.
 
 Success means more qualified donations and grant requests from local schools — while keeping the family's story and the organization's claims honest.
 
 ## Positioning
 
-Local money, local decisions. Play 4 More is a small, volunteer-run fund inspired by one Medical Lake kid's love of basketball, not a national sports charity or a paid fundraising platform. Every dollar is raised in Spokane County and directed to school programs there. The story is personal, the overhead is small, and the receipts are available.
+Local money, local decisions. Play 4 More is a small, volunteer-run fund inspired by one Medical Lake kid's love of basketball, not a national sports charity or a paid fundraising platform. Every dollar is raised in Medical Lake and directed to Medical Lake High School programs. The story is personal, the overhead is small, and the receipts are available.
 
 ## Operating Context
 

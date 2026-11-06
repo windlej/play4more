@@ -1,7 +1,7 @@
 ---
 title: "Donate"
-description: "Give to Play 4 More and put local dollars on the court for Spokane County high school sports."
-lede: "Put your dollars on the court. Gifts support local grants for Spokane County high school sports."
+description: "Give to Play 4 More and put local dollars on the court for Medical Lake High School sports."
+lede: "Put your dollars on the court. Gifts support local grants for Medical Lake High School sports."
 window_title: "DONATE.EXE"
 body_title: "WAYS_TO_GIVE.TXT"
 header_actions:
@@ -70,7 +70,7 @@ Email <a href="mailto:give@play4more.org?subject=Team%20sponsorship">give@play4m
 
 ## Where the money goes
 
-Gifts support grants to Spokane County high school sports programs and the small costs of running the fund — things like filing fees, insurance, and a PO box. Play 4 More is volunteer-run, and we keep the overhead low on purpose.
+Gifts support grants to Medical Lake High School athletic programs and the small costs of running the fund — things like filing fees, insurance, and a PO box. Play 4 More is volunteer-run, and we keep the overhead low on purpose.
 
 We don't use paid fundraisers, and we don't send money to a national office. Decisions are made by a volunteer board of local residents.
 
