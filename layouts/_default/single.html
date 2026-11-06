@@ -12,6 +12,13 @@
       <div class="win__body">
         <h1 class="display display--page">{{ .Title }}</h1>
         {{ with .Params.lede }}<p class="lede">{{ . | markdownify }}</p>{{ end }}
+        {{ with .Params.header_actions }}
+        <div class="btn-row page__actions">
+          {{- range . }}
+          <a class="btn{{ if eq .style "primary" }} btn--primary{{ end }}" href="{{ .url }}">{{ .label }}</a>
+          {{- end }}
+        </div>
+        {{ end }}
       </div>
     </div>
 

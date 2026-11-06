@@ -4,6 +4,13 @@ description: "Give to Play 4 More and put local dollars on the court for Spokane
 lede: "Put your dollars on the court. Gifts support local grants for Spokane County high school sports."
 window_title: "DONATE.EXE"
 body_title: "WAYS_TO_GIVE.TXT"
+header_actions:
+  - label: "Email to give"
+    url: "mailto:give@play4more.org?subject=Gift%20to%20Play%204%20More"
+    style: "primary"
+  - label: "Mail a check"
+    url: "#by-check"
+    style: "secondary"
 facts:
   - label: "Status"
     value: "501(c)(3) public charity"
@@ -43,10 +50,10 @@ sidebar: |
     <p>A steady gift lets us plan ahead and say yes to more requests before the season starts.</p>
     <a class="btn btn--small" href="mailto:give@play4more.org?subject=Monthly%20gift%20to%20Play%204%20More">Set up monthly</a>
   </div>
-  <div class="give-card">
+  <div class="give-card" id="by-check">
     <h3>By check</h3>
     <p>Mail a check payable to Play 4 More. Include your email if you'd like a receipt by email.</p>
-    <a class="btn btn--small" href="mailto:give@play4more.org?subject=Check%20gift%20to%20Play%204%20More">Get mailing details</a>
+    <p class="give-card__address">Play 4 More<br>PO Box 0000<br>Medical Lake, WA 99022</p>
   </div>
   <div class="give-card">
     <h3>Employer match</h3>

@@ -196,6 +196,7 @@ The detector immediately flags some things this project does on purpose. `.impec
 | Home page sections | `layouts/index.html` |
 | Story, Programs, Schools, About, Donate, Contact, Transparency, Privacy | `content/*.md` |
 | Page title windows and side notes | Front matter in each content file |
+| Donate header quick actions | `header_actions` in `content/donate.md` |
 | Colors, type, layout, responsive rules | `assets/css/main.css` |
 | Header and footer | `layouts/partials/header.html`, `layouts/partials/footer.html` |
 | Logo and illustrations | `static/img/` |
@@ -233,7 +234,7 @@ The retro window furniture is decorative. The small squares in the title bars ar
 ├── brand/email-signature.html # paste-ready Gmail signature
 ├── docs/preview.png           # README screenshot
 ├── .github/workflows/deploy.yml
-├── .impeccable/config.json    # intentional detector waivers
+├── .impeccable/               # detector config + critique snapshots
 ├── .opencode/                 # project-local Impeccable skill
 ├── BRAND.md
 ├── PRODUCT.md

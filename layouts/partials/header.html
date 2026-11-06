@@ -1,4 +1,6 @@
 {{- $current := .RelPermalink -}}
+{{- $giveHref := "/donate/" | relURL -}}
+{{- if eq $current "/donate/" }}{{ $giveHref = "#give" }}{{ end -}}
 <header class="site-header">
   <div class="desktop">
     <div class="site-header__frame">
@@ -21,7 +23,7 @@
           {{- end }}
         </nav>
 
-        <a class="btn btn--primary" href="{{ "/donate/" | relURL }}">Give</a>
+        <a class="btn btn--primary" href="{{ $giveHref }}">Give</a>
       </div>
     </div>
   </div>

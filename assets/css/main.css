@@ -1551,6 +1551,10 @@ ol {
   margin-top: 18px;
 }
 
+.page__actions {
+  margin-top: 20px;
+}
+
 .page__body {
   margin-top: 28px;
   padding-bottom: 8px;
@@ -1924,6 +1928,15 @@ ol {
   margin-top: 12px;
 }
 
+.give-card__address {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(0, 0, 0, 0.4);
+  font-family: var(--mono);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
 .give-card--accent {
   background: var(--teal);
 }
@@ -2263,8 +2276,8 @@ ol {
     top: auto;
   }
 
-  .open-files > .win:nth-child(2),
-  .open-files > .win:nth-child(3) {
+  .open-files > .win:nth-child(n) {
+    grid-column: 1 / -1;
     margin-top: 0;
   }
 
