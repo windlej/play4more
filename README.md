@@ -102,6 +102,8 @@ The canonical URL and Open Graph URLs are set to `https://play4more.org/` in `hu
 
 The included workflow at `.github/workflows/deploy.yml` builds Hugo and deploys with Wrangler. It is optional — Cloudflare's Git integration is simpler and is the recommended path.
 
+> The workflow is currently **disabled** in the GitHub repository so pushes don't fail before the Cloudflare secrets exist. Re-enable it under **Actions → Deploy to Cloudflare Pages → Enable workflow** after adding the secrets below.
+
 To use it:
 
 1. Create a Cloudflare API token with **Cloudflare Pages: Edit** permission.
