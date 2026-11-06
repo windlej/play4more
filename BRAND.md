@@ -75,11 +75,11 @@ Warm, direct, local. Short sentences. Concrete costs and real places. Sports lan
 - Windows have a 2px black border, a grey frame, a white top-left bevel, and a dark bottom-right edge.
 - Reading wells are cream. Selected/inset areas reverse the bevel.
 - Every fake control must be clearly decorative (plain beveled squares, no X or minimize symbols). If it looks like a button, make it work.
-- Keep one strong color field at a time: teal for programs, orange for the guestbook, cream for benefits.
+- Keep one strong color field at a time: teal for the process section; orange for the ticker and calls to action.
 - Use natural photographs when available. The current court illustrations are placeholders, not a permanent style.
 - Motion: one slow, two-step arrow in the ticker. Respect `prefers-reduced-motion`; no fake loading screens or system alerts.
 - **No separate eyebrow labels above headings.** The window title bar is the label; the heading carries the message. This is an intentional waiver of Impeccable's kicker rule because the window chrome is structural, not a decorative kicker.
-- **Nested windows and inset wells are intentional.** A facts screen inside a window, a beveled note inside a card, and a guestbook card inside a window are part of the retro desktop world, not accidental nested cards.
+- **Nested windows and inset wells are intentional.** A facts screen inside a window and an inset step grid inside a window are part of the retro desktop world, not accidental nested cards.
 
 ## Social card
 

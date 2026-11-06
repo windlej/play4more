@@ -8,7 +8,7 @@ The design is a retro desktop: offset windows, hard bevels, file names, and brig
 
 ## What's here
 
-- Home page with the story, programs, grant steps, giving information, and a community guestbook
+- Home page with the fund's purpose, what it funds, grant steps, and giving information
 - Pages for **Our story**, **Programs**, **Schools**, **About**, **Donate**, **Contact**, **Transparency**, and **Privacy**
 - A 501(c)(3)-friendly organization section with EIN, service area, board/governance language, documents, and donor policy
 - Self-hosted fonts and a custom logo, favicon, Apple touch icon, and 1200 × 630 social card
