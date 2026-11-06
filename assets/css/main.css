@@ -1706,7 +1706,7 @@ ol {
   padding: 18px 20px;
   background: var(--white);
   border: 2px solid #000;
-  border-left: 8px solid var(--orange);
+  border-top: 6px solid var(--orange);
   box-shadow: var(--bevel-inset);
   font-family: var(--display);
   font-size: 1.35rem;
